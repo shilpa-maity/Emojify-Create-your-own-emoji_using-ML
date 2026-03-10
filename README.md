@@ -51,4 +51,4 @@ Required Libraries:
 
 This project has been built using tensorflow-gpu and Ubuntu 22.04 as host OS using Jupyter Notebook. Errors can arise due to incompatibility, therefore several changes can be made according to the IDE and host OS.
 
-follow me 
+Follow me 
